@@ -4,17 +4,17 @@ version = "0.1.0"
 description = "Digital Cousin config service: the project-wide runtime configuration, stored in SQLite"
 requires-python = ">=3.11,<3.12"
 dependencies = [
-  "fastapi>=0.143.0",
-  "uvicorn[standard]>=0.54.0",
-  "pydantic>=2.14.1",
+  "fastapi>=0.165.0",
+  "uvicorn[standard]>=0.55.0",
+  "pydantic>=2.14.4",
 ]
 
 [dependency-groups]
 dev = [
-  "pytest>=9.1.1",
+  "pytest>=9.2.0",
   "pytest-cov>=7.1.0",
-  "mypy>=2.4.0",
-  "httpx>=0.28.1",
+  "mypy>=2.4.1",
+  "httpx>=0.29.0",
 ]
 
 [build-system]
